@@ -1,1 +1,13 @@
-#for cloud project
+# Secrets & Keys (NEVER commit)
+*.pem
+*.key
+.env
+
+# Build & Pipeline Artifacts
+*.tar
+rendered-deployment.yaml
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
